@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 泥面人 (Clayface)
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1400940@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Horror\, Thriller\, Sci-Fi\n\n好莱坞新星马特·
@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 荒野丛林 (Wildwood)
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-791523@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Animation\, Adventure\, Fantasy\n\n普鲁和同班同
@@ -53,10 +53,29 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 Una Gata Valiente (Brave Cat)
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20261201T040208Z
+UID:movie-1300862@sg-events-calendar
+CATEGORIES:Movies,Singapore
+DESCRIPTION:Genres: Animation\, Drama\, Adventure\n\nTMDB: https://www.the
+ moviedb.org/movie/1300862
+IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/2OD1YPty
+ czGfEYp3es7C2JIJNPk.jpg
+TRANSP:TRANSPARENT
+URL:https://www.themoviedb.org/movie/1300862
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Event Reminder
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 猫鼬 (The Mongoose)
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1294189@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Thriller\n\n一位被冤枉的战争英雄，
@@ -78,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 哥斯拉-0.0 (Godzilla Minus Zero)
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1381071@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Horror\, Action\, Sci-Fi\n\n人类的罪与罚。已
@@ -99,54 +118,10 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 戴帽子的猫 (The Cat in the Hat)
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-DTSTAMP:20261130T132540Z
-UID:movie-1117898@sg-events-calendar
-CATEGORIES:Movies,Singapore
-DESCRIPTION:Genres: Comedy\, Adventure\, Fantasy\, Animation\n\n改编自
- 苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到
- 最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比
- 和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险
- ，也可能成为他证明自己的最后机会，否则就将失去魔
- 法帽。\n\nTMDB: https://www.themoviedb.org/movie/1117898
-IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/6qBLbcj7
- kM2pkrkGHAOwcleVVqy.jpg
-TRANSP:TRANSPARENT
-URL:https://www.themoviedb.org/movie/1117898
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Event Reminder
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 野兽座驾 (The Beast)
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-DTSTAMP:20261130T132540Z
-UID:movie-1185344@sg-events-calendar
-CATEGORIES:Movies,Singapore
-DESCRIPTION:Genres: Action\, Thriller\n\n当一支身份不明的敌军策
- 划改变反对美国时，总统为了挽救自己的生命和美国的
- 安危，揭露了“野兽”高度机密的进攻能力。\n\nTMDB: http
- s://www.themoviedb.org/movie/1185344
-IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/7OkvH3Ps
- OpWJRWX5zJhlK2O9kra.jpg
-TRANSP:TRANSPARENT
-URL:https://www.themoviedb.org/movie/1185344
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Event Reminder
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 寒夜怪谈 (Ebenezer)
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1567605@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Fantasy\n\n改编自查尔斯·狄更斯小
@@ -165,11 +140,32 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 野兽座驾 (The Beast)
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+DTSTAMP:20261201T040208Z
+UID:movie-1185344@sg-events-calendar
+CATEGORIES:Movies,Singapore
+DESCRIPTION:Genres: Action\, Thriller\n\n当一支身份不明的敌军策
+ 划改变反对美国时，总统为了挽救自己的生命和美国的
+ 安危，揭露了“野兽”高度机密的进攻能力。\n\nTMDB: http
+ s://www.themoviedb.org/movie/1185344
+IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/7OkvH3Ps
+ OpWJRWX5zJhlK2O9kra.jpg
+TRANSP:TRANSPARENT
+URL:https://www.themoviedb.org/movie/1185344
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Event Reminder
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 饥饿游戏：收获日出 (The Hunger Games: Sunrise on the
   Reaping)
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1300968@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\n改编自苏珊·柯林
@@ -192,7 +188,7 @@ SUMMARY:🎬 后来，有个克里夫 (THE FURTHER MIS-ADVENTURES OF CLIFF
   BOOTH)
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1457866@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Crime\, Thriller\n\n　　谋杀、勒索、盗窃、
@@ -236,7 +232,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 魔法秘境 (Hexed)
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1538497@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Adventure\, Fantasy\, Animation\n\n一名冲
@@ -258,7 +254,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 拜见岳父大人4 (Focker In-Law)
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1400336@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Romance\n\n格雷格得知儿子亨利准备
@@ -280,7 +276,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Recep İvedik 8: Veresiye (Recep Ivedik 8: On Tab)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1584720@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\n\nTMDB: https://www.themoviedb.org/movie/15847
@@ -300,7 +296,7 @@ SUMMARY:🎬 蝙蝠侠：骑士陨落 第二部 (Batman: Knightfall Part 2
  : Knightquest)
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1389765@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Animation\, Action\, Adventure\n\n让-保罗·瓦利
@@ -322,7 +318,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 沙丘3 (Dune: Part Three)
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1170608@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Adventure\, Sci-Fi\n\n改编自弗兰克·赫伯特的
@@ -331,8 +327,8 @@ DESCRIPTION:Genres: Adventure\, Sci-Fi\n\n改编自弗兰克·赫伯特的
  归、新威胁浮现与暗中背叛，保罗深陷一场阴谋，并必
  须直面权力的代价与所爱之人的命运。\n\nTMDB: https://www.t
  hemoviedb.org/movie/1170608
-IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/h9dZTRIm
- GRpasS3OEt5GzSTMHUb.jpg
+IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/KDlLzHTT
+ E7vjplaXT5SfRZahwZ.jpg
 TRANSP:TRANSPARENT
 URL:https://www.themoviedb.org/movie/1170608
 BEGIN:VALARM
@@ -345,7 +341,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 复仇者联盟5 (Avengers: Doomsday)
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1003596@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\n来自三个截然不
@@ -363,29 +359,10 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Avengers VS Doctor Doom! - Avengers: Doomsday Parody
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261130T132540Z
-UID:movie-1851846@sg-events-calendar
-CATEGORIES:Movies,Singapore
-DESCRIPTION:Genres: Comedy\, Action\, Adventure\n\nTMDB: https://www.themo
- viedb.org/movie/1851846
-IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/85polRv7
- 0e0lnknpXJ3RiDH0TbZ.jpg
-TRANSP:TRANSPARENT
-URL:https://www.themoviedb.org/movie/1851846
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Event Reminder
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 Trevor And Andy Vs Aliens
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1746171@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Adventure\, Sci-Fi\n\nTMDB: https://www.themo
@@ -404,7 +381,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Milan Baroš: Srdcař
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1792358@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Documentary\n\nTMDB: https://www.themoviedb.org/movie/
@@ -421,7 +398,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Mädchen in Uniform
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1449002@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Drama\, Romance\n\nTMDB: https://www.themoviedb.org/mo
@@ -438,7 +415,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Godzilla x Kong: Supernova
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261130T132540Z
+DTSTAMP:20261201T040208Z
 UID:movie-1288438@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\nTMDB: https://www.themo
@@ -454,71 +431,10 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎭 Kalaa Utsavam – Indian Festival of Arts 2026
-DTSTART;TZID=Asia/Singapore:20261130T212538
-DTEND;TZID=Asia/Singapore:20261130T232538
-DTSTAMP:20261130T132540Z
-UID:esplanade-kalaa-utsavam---indian-festival-of-arts-2026@sg-events-calen
- dar
-CATEGORIES:Events,Singapore
-DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
- /www.esplanade.com/whats-on/festivals-and-series/kalaa-utsavam-indian-fest
- ival-of-arts/2026\n\nTickets/Info: https://www.esplanade.com/whats-on/fest
- ivals-and-series/kalaa-utsavam-indian-festival-of-arts/2026
-LOCATION:Esplanade – Theatres on the Bay
-URL:https://www.esplanade.com/whats-on/festivals-and-series/kalaa-utsavam-
- indian-festival-of-arts/2026
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Event Reminder
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎭 Mosaic Music Series
-DTSTART;TZID=Asia/Singapore:20261130T212538
-DTEND;TZID=Asia/Singapore:20261130T232538
-DTSTAMP:20261130T132540Z
-UID:esplanade-mosaic-music-series@sg-events-calendar
-CATEGORIES:Events,Singapore
-DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
- /www.esplanade.com/whats-on/festivals-and-series/mosaic-music-series\n\nTi
- ckets/Info: https://www.esplanade.com/whats-on/festivals-and-series/mosaic
- -music-series
-LOCATION:Esplanade – Theatres on the Bay
-URL:https://www.esplanade.com/whats-on/festivals-and-series/mosaic-music-s
- eries
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Event Reminder
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎭 Soundtracks 2026
-DTSTART;TZID=Asia/Singapore:20261130T212538
-DTEND;TZID=Asia/Singapore:20261130T232538
-DTSTAMP:20261130T132540Z
-UID:esplanade-soundtracks-2026@sg-events-calendar
-CATEGORIES:Events,Singapore
-DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
- /www.esplanade.com/whats-on/festivals-and-series/soundtracks/2026\n\nTicke
- ts/Info: https://www.esplanade.com/whats-on/festivals-and-series/soundtrac
- ks/2026
-LOCATION:Esplanade – Theatres on the Bay
-URL:https://www.esplanade.com/whats-on/festivals-and-series/soundtracks/20
- 26
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Event Reminder
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎭 Voices – A Festival of Song
-DTSTART;TZID=Asia/Singapore:20261130T212538
-DTEND;TZID=Asia/Singapore:20261130T232538
-DTSTAMP:20261130T132540Z
+DTSTART;TZID=Asia/Singapore:20261201T120205
+DTEND;TZID=Asia/Singapore:20261201T140205
+DTSTAMP:20261201T040208Z
 UID:esplanade-voices---a-festival-of-song@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
@@ -535,10 +451,70 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎭 Come Together 2026
+DTSTART;TZID=Asia/Singapore:20261201T120205
+DTEND;TZID=Asia/Singapore:20261201T140205
+DTSTAMP:20261201T040208Z
+UID:esplanade-come-together-2026@sg-events-calendar
+CATEGORIES:Events,Singapore
+DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
+ /www.esplanade.com/whats-on/festivals-and-series/come-together/2026\n\nTic
+ kets/Info: https://www.esplanade.com/whats-on/festivals-and-series/come-to
+ gether/2026
+LOCATION:Esplanade – Theatres on the Bay
+URL:https://www.esplanade.com/whats-on/festivals-and-series/come-together/
+ 2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Event Reminder
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎭 Mosaic Music Series
+DTSTART;TZID=Asia/Singapore:20261201T120205
+DTEND;TZID=Asia/Singapore:20261201T140205
+DTSTAMP:20261201T040208Z
+UID:esplanade-mosaic-music-series@sg-events-calendar
+CATEGORIES:Events,Singapore
+DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
+ /www.esplanade.com/whats-on/festivals-and-series/mosaic-music-series\n\nTi
+ ckets/Info: https://www.esplanade.com/whats-on/festivals-and-series/mosaic
+ -music-series
+LOCATION:Esplanade – Theatres on the Bay
+URL:https://www.esplanade.com/whats-on/festivals-and-series/mosaic-music-s
+ eries
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Event Reminder
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎭 Singapore Fringe Festival 2027
+DTSTART;TZID=Asia/Singapore:20261201T120205
+DTEND;TZID=Asia/Singapore:20261201T140205
+DTSTAMP:20261201T040208Z
+UID:esplanade-singapore-fringe-festival-2027@sg-events-calendar
+CATEGORIES:Events,Singapore
+DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
+ /www.esplanade.com/whats-on/festivals-and-series/singapore-fringe-festival
+ \n\nTickets/Info: https://www.esplanade.com/whats-on/festivals-and-series/
+ singapore-fringe-festival
+LOCATION:Esplanade – Theatres on the Bay
+URL:https://www.esplanade.com/whats-on/festivals-and-series/singapore-frin
+ ge-festival
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Event Reminder
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎭 Huayi – Chinese Festival of Arts 2027
-DTSTART;TZID=Asia/Singapore:20261130T212538
-DTEND;TZID=Asia/Singapore:20261130T232538
-DTSTAMP:20261130T132540Z
+DTSTART;TZID=Asia/Singapore:20261201T120205
+DTEND;TZID=Asia/Singapore:20261201T140205
+DTSTAMP:20261201T040208Z
 UID:esplanade-huayi---chinese-festival-of-arts-2027@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
