@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Una Gata Valiente (Brave Cat)
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1300862@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Animation\, Drama\, Adventure\n\nTMDB: https://www.the
@@ -31,7 +31,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 猫鼬 (The Mongoose)
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1294189@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Thriller\n\n一位被冤枉的战争英雄，
@@ -53,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 哥斯拉-0.0 (Godzilla Minus Zero)
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1381071@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Horror\, Action\, Sci-Fi\n\n人类的罪与罚。已
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 寒夜怪谈 (Ebenezer)
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1567605@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Fantasy\n\n改编自查尔斯·狄更斯小
@@ -96,32 +96,11 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 野兽座驾 (The Beast)
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-DTSTAMP:20261202T174835Z
-UID:movie-1185344@sg-events-calendar
-CATEGORIES:Movies,Singapore
-DESCRIPTION:Genres: Action\, Thriller\n\n当一支身份不明的敌军策
- 划改变反对美国时，总统为了挽救自己的生命和美国的
- 安危，揭露了“野兽”高度机密的进攻能力。\n\nTMDB: http
- s://www.themoviedb.org/movie/1185344
-IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/7OkvH3Ps
- OpWJRWX5zJhlK2O9kra.jpg
-TRANSP:TRANSPARENT
-URL:https://www.themoviedb.org/movie/1185344
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Event Reminder
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 饥饿游戏：收获日出 (The Hunger Games: Sunrise on the
   Reaping)
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1300968@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\n改编自苏珊·柯林
@@ -143,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 魔法秘境 (Hexed)
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1538497@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Adventure\, Fantasy\, Animation\n\n一名冲
@@ -165,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 拜见岳父大人4 (Focker In-Law)
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1400336@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Romance\n\n格雷格得知儿子亨利准备
@@ -187,21 +166,16 @@ BEGIN:VEVENT
 SUMMARY:🎬 暴力之夜2 (Violent Night 2)
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1078446@sg-events-calendar
 CATEGORIES:Movies,Singapore
-DESCRIPTION:Genres: Comedy\, Action\n\n　　因杀戮过重，圣诞老
- 人被剥夺神力并困于新泽西州一座废弃商场，与北极彻
- 底失联。此时，犯罪头目正率领武装爪牙及叛变的邪恶
- 精灵企图摧毁小镇的圣诞氛围。失去超能力的他只能依
- 靠凡人肉体，将彩灯、姜饼模具等圣诞装饰化为致命武
- 器，在迷宫般的商场内与匪帮展开血腥巷战。就在他陷
- 入劣势之际，武力值爆表的“战斗型”圣诞老婆婆持剑
- 杀入战场驰援。夫妻二人并肩作战，誓要将整座商场变
- 成给坏蛋们的最终礼物盒。\n\nTMDB: https://www.themoviedb.org/m
- ovie/1078446
-IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/p1AjuGor
- 48im2ZAtcxI6RkrZNBD.jpg
+DESCRIPTION:Genres: Comedy\, Action\n\n圣诞老人再次出手，对抗
+ 侵扰银铃购物中心商户的残暴黑帮头目。然而，当他逐
+ 渐失去魔力，必须重新找回圣诞的真正意义，并与克劳
+ 斯夫人联手，守护深陷危机的购物中心。\n\nTMDB: https://ww
+ w.themoviedb.org/movie/1078446
+IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/sjcfwR73
+ 1f5dqeeIqOt60xO1Ukz.jpg
 TRANSP:TRANSPARENT
 URL:https://www.themoviedb.org/movie/1078446
 BEGIN:VALARM
@@ -214,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Recep İvedik 8: Veresiye (Recep Ivedik 8: On Tab)
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1584720@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\n\nTMDB: https://www.themoviedb.org/movie/15847
@@ -234,7 +208,7 @@ SUMMARY:🎬 蝙蝠侠：骑士陨落 第二部 (Batman: Knightfall Part 2
  : Knightquest)
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1389765@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Animation\, Action\, Adventure\n\n让-保罗·瓦利
@@ -256,15 +230,14 @@ BEGIN:VEVENT
 SUMMARY:🎬 沙丘3 (Dune: Part Three)
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1170608@sg-events-calendar
 CATEGORIES:Movies,Singapore
-DESCRIPTION:Genres: Adventure\, Sci-Fi\n\n改编自弗兰克·赫伯特的
- 科幻小说《沙丘2：沙丘救世主》。保罗·厄崔迪夺取帝
- 国统治权近二十年后，成为冷酷的皇帝。面对旧盟友回
- 归、新威胁浮现与暗中背叛，保罗深陷一场阴谋，并必
- 须直面权力的代价与所爱之人的命运。\n\nTMDB: https://www.t
- hemoviedb.org/movie/1170608
+DESCRIPTION:Genres: Adventure\, Sci-Fi\n\n保罗·厄崔迪夺取帝国统
+ 治权近二十年后，成为冷酷的皇帝。面对旧盟友回归、
+ 新威胁浮现与暗中背叛，保罗深陷一场阴谋，并必须直
+ 面权力的代价与所爱之人的命运。\n\nTMDB: https://www.themovi
+ edb.org/movie/1170608
 IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/KDlLzHTT
  E7vjplaXT5SfRZahwZ.jpg
 TRANSP:TRANSPARENT
@@ -279,7 +252,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 复仇者联盟5 (Avengers: Doomsday)
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1003596@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\n来自三个截然不
@@ -300,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Trevor And Andy Vs Aliens
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1746171@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Adventure\, Sci-Fi\n\nTMDB: https://www.themo
@@ -319,7 +292,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Milan Baroš: Srdcař
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1792358@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Documentary\n\nTMDB: https://www.themoviedb.org/movie/
@@ -336,7 +309,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Mädchen in Uniform
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1449002@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Drama\, Romance\n\nTMDB: https://www.themoviedb.org/mo
@@ -353,7 +326,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Godzilla x Kong: Supernova
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261202T174835Z
+DTSTAMP:20261203T190510Z
 UID:movie-1288438@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\nTMDB: https://www.themo
@@ -370,9 +343,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Voices – A Festival of Song
-DTSTART;TZID=Asia/Singapore:20261203T014834
-DTEND;TZID=Asia/Singapore:20261203T034834
-DTSTAMP:20261202T174835Z
+DTSTART;TZID=Asia/Singapore:20261204T030508
+DTEND;TZID=Asia/Singapore:20261204T050508
+DTSTAMP:20261203T190510Z
 UID:esplanade-voices---a-festival-of-song@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
@@ -390,9 +363,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Come Together 2026
-DTSTART;TZID=Asia/Singapore:20261203T014834
-DTEND;TZID=Asia/Singapore:20261203T034834
-DTSTAMP:20261202T174835Z
+DTSTART;TZID=Asia/Singapore:20261204T030508
+DTEND;TZID=Asia/Singapore:20261204T050508
+DTSTAMP:20261203T190510Z
 UID:esplanade-come-together-2026@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
@@ -410,9 +383,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Mosaic Music Series
-DTSTART;TZID=Asia/Singapore:20261203T014834
-DTEND;TZID=Asia/Singapore:20261203T034834
-DTSTAMP:20261202T174835Z
+DTSTART;TZID=Asia/Singapore:20261204T030508
+DTEND;TZID=Asia/Singapore:20261204T050508
+DTSTAMP:20261203T190510Z
 UID:esplanade-mosaic-music-series@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
@@ -430,9 +403,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Singapore Fringe Festival 2027
-DTSTART;TZID=Asia/Singapore:20261203T014834
-DTEND;TZID=Asia/Singapore:20261203T034834
-DTSTAMP:20261202T174835Z
+DTSTART;TZID=Asia/Singapore:20261204T030508
+DTEND;TZID=Asia/Singapore:20261204T050508
+DTSTAMP:20261203T190510Z
 UID:esplanade-singapore-fringe-festival-2027@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
@@ -450,9 +423,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Huayi – Chinese Festival of Arts 2027
-DTSTART;TZID=Asia/Singapore:20261203T014834
-DTEND;TZID=Asia/Singapore:20261203T034834
-DTSTAMP:20261202T174835Z
+DTSTART;TZID=Asia/Singapore:20261204T030508
+DTEND;TZID=Asia/Singapore:20261204T050508
+DTSTAMP:20261203T190510Z
 UID:esplanade-huayi---chinese-festival-of-arts-2027@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
