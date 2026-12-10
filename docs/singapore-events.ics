@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Kona\, una gata valiente (Brave Cat)
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1300862@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Animation\, Drama\, Adventure\n\nTMDB: https://www.the
@@ -31,7 +31,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 哥斯拉-0.0 (Godzilla Minus Zero)
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1381071@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Horror\, Action\, Sci-Fi\n\n人类的罪与罚。已
@@ -55,14 +55,14 @@ BEGIN:VEVENT
 SUMMARY:🎬 如何干一票大的 (How to Rob a Bank)
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1437511@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Crime\, Action\, Thriller\n\n别人抢劫东躲西藏
  ，他们直播全网教学，别人抢劫只想暴富，他们只为分
  给需要的人！当规则不再公平，欲望横流的金钱游戏，
- 谁才是真的掠夺者？.\n\nTMDB: https://www.themoviedb.org/movie/143
- 7511
+ 谁才是真的掠夺者？\n\nTMDB: https://www.themoviedb.org/movie/1437
+ 511
 IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/qAoG1zAf
  c3Phd0u4A6TY2JjikyW.jpg
 TRANSP:TRANSPARENT
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 寒夜怪谈 (Ebenezer)
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1567605@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Fantasy\n\n改编自查尔斯·狄更斯小
@@ -100,7 +100,7 @@ SUMMARY:🎬 饥饿游戏：收获日出 (The Hunger Games: Sunrise on the
   Reaping)
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1300968@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\n改编自苏珊·柯林
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 魔法秘境 (Hexed)
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1538497@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Adventure\, Fantasy\, Animation\n\n一名冲
@@ -144,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 拜见岳父大人4 (Focker In-Law)
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1400336@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Romance\n\n格雷格得知儿子亨利准备
@@ -166,7 +166,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 暴力之夜2 (Violent Night 2)
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1078446@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Action\n\n圣诞老人再次出手，对抗
@@ -185,49 +185,11 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 Ingkong
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261209T133630Z
-UID:movie-1859852@sg-events-calendar
-CATEGORIES:Movies,Singapore
-DESCRIPTION:Genres: Drama\, Documentary\n\nTMDB: https://www.themoviedb.or
- g/movie/1859852
-IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/iodKWDhv
- GVncBx1RA8rFxo2Czbj.jpg
-TRANSP:TRANSPARENT
-URL:https://www.themoviedb.org/movie/1859852
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Event Reminder
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 Recep İvedik 8: Veresiye (Recep Ivedik 8: On Tab)
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-DTSTAMP:20261209T133630Z
-UID:movie-1584720@sg-events-calendar
-CATEGORIES:Movies,Singapore
-DESCRIPTION:Genres: Comedy\n\nTMDB: https://www.themoviedb.org/movie/15847
- 20
-IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/mpdCEMQw
- Fn9Oq5sjix5EMc4mZQf.jpg
-TRANSP:TRANSPARENT
-URL:https://www.themoviedb.org/movie/1584720
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Event Reminder
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎬 蝙蝠侠：骑士陨落 第二部 (Batman: Knightfall Part 2
  : Knightquest)
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1389765@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Animation\, Action\, Adventure\n\n让-保罗·瓦利
@@ -249,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 沙丘3 (Dune: Part Three)
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1170608@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Adventure\, Sci-Fi\n\n保罗·厄崔迪夺取帝国统
@@ -271,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 复仇者联盟5 (Avengers: Doomsday)
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1003596@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\n来自三个截然不
@@ -292,7 +254,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Trevor And Andy Vs Aliens
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1746171@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Comedy\, Adventure\, Sci-Fi\n\nTMDB: https://www.themo
@@ -311,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 EVE x Marvelous
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1863177@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:TMDB: https://www.themoviedb.org/movie/1863177
@@ -329,7 +291,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Milan Baroš: Srdcař
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1792358@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Documentary\n\nTMDB: https://www.themoviedb.org/movie/
@@ -346,7 +308,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Mädchen in Uniform
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1449002@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Drama\, Romance\n\nTMDB: https://www.themoviedb.org/mo
@@ -363,7 +325,7 @@ BEGIN:VEVENT
 SUMMARY:🎬 Deadcast
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1860196@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Horror\, Comedy\n\nTMDB: https://www.themoviedb.org/mo
@@ -379,11 +341,30 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 刺猬索尼克4 (Sonic the Hedgehog 4)
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+DTSTAMP:20261210T043244Z
+UID:movie-1401586@sg-events-calendar
+CATEGORIES:Movies,Singapore
+DESCRIPTION:Genres: Comedy\, Action\, Sci-Fi\n\nTMDB: https://www.themovie
+ db.org/movie/1401586
+IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/fszzCq8F
+ HAw0Z5aTu9EuRtcpDuP.jpg
+TRANSP:TRANSPARENT
+URL:https://www.themoviedb.org/movie/1401586
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Event Reminder
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 哥斯拉大战金刚3：超新星之战 (Godzilla x Kong: Su
  pernova)
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261209T133630Z
+DTSTAMP:20261210T043244Z
 UID:movie-1288438@sg-events-calendar
 CATEGORIES:Movies,Singapore
 DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\n神秘晶体陨石坠
@@ -391,8 +372,8 @@ DESCRIPTION:Genres: Action\, Adventure\, Sci-Fi\n\n神秘晶体陨石坠
  威胁正悄然逼近。为阻止全球浩劫，人类与泰坦巨兽联
  手对抗危机。然而，金刚遭敌人感染，地球陷入毁灭边
  缘。\n\nTMDB: https://www.themoviedb.org/movie/1288438
-IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/7joh6rMX
- kO3R1JylkOKBw263d5y.jpg
+IMAGE;DISPLAY=THUMBNAIL;VALUE=URI:https://image.tmdb.org/t/p/w342/te3tfcwT
+ adbDU3sCo72fBbOgbtH.jpg
 TRANSP:TRANSPARENT
 URL:https://www.themoviedb.org/movie/1288438
 BEGIN:VALARM
@@ -403,9 +384,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Voices – A Festival of Song
-DTSTART;TZID=Asia/Singapore:20261209T213627
-DTEND;TZID=Asia/Singapore:20261209T233627
-DTSTAMP:20261209T133630Z
+DTSTART;TZID=Asia/Singapore:20261210T123241
+DTEND;TZID=Asia/Singapore:20261210T143241
+DTSTAMP:20261210T043244Z
 UID:esplanade-voices---a-festival-of-song@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
@@ -423,9 +404,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Come Together 2026
-DTSTART;TZID=Asia/Singapore:20261209T213627
-DTEND;TZID=Asia/Singapore:20261209T233627
-DTSTAMP:20261209T133630Z
+DTSTART;TZID=Asia/Singapore:20261210T123241
+DTEND;TZID=Asia/Singapore:20261210T143241
+DTSTAMP:20261210T043244Z
 UID:esplanade-come-together-2026@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
@@ -443,9 +424,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Mosaic Music Series
-DTSTART;TZID=Asia/Singapore:20261209T213627
-DTEND;TZID=Asia/Singapore:20261209T233627
-DTSTAMP:20261209T133630Z
+DTSTART;TZID=Asia/Singapore:20261210T123241
+DTEND;TZID=Asia/Singapore:20261210T143241
+DTSTAMP:20261210T043244Z
 UID:esplanade-mosaic-music-series@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
@@ -463,9 +444,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Singapore Fringe Festival 2027
-DTSTART;TZID=Asia/Singapore:20261209T213627
-DTEND;TZID=Asia/Singapore:20261209T233627
-DTSTAMP:20261209T133630Z
+DTSTART;TZID=Asia/Singapore:20261210T123241
+DTEND;TZID=Asia/Singapore:20261210T143241
+DTSTAMP:20261210T043244Z
 UID:esplanade-singapore-fringe-festival-2027@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
@@ -483,9 +464,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎭 Huayi – Chinese Festival of Arts 2027
-DTSTART;TZID=Asia/Singapore:20261209T213627
-DTEND;TZID=Asia/Singapore:20261209T233627
-DTSTAMP:20261209T133630Z
+DTSTART;TZID=Asia/Singapore:20261210T123241
+DTEND;TZID=Asia/Singapore:20261210T143241
+DTSTAMP:20261210T043244Z
 UID:esplanade-huayi---chinese-festival-of-arts-2027@sg-events-calendar
 CATEGORIES:Events,Singapore
 DESCRIPTION:Venue: Esplanade – Theatres on the Bay\n\nMore info: https:/
